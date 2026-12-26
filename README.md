@@ -1,6 +1,10 @@
 # home
 There's no place like ~
 
+## 👉 [`.bash_profile`](.bash_profile)
+
+The interesting part of this repo.
+
 ## Howto
 
 ### Generate key for git via SSH ([enter][enter] for empty passphrase):
